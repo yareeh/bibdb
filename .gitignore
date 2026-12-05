@@ -27,6 +27,15 @@ go.work
 # End of https://www.toptal.com/developers/gitignore/api/go
 
 # Project
-bibdb
-dist/.claude
-.claude
+/bibdb
+dist/
+.claude/
+
+# Secrets
+.env
+.env.*
+*.pem
+*.key
+*.p12
+credentials.json
+secrets/
